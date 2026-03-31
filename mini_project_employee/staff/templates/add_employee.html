@@ -1,0 +1,37 @@
+
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}" />
+{% endblock css %}
+{% block content %}
+    
+
+    <form method="POST">
+    <h2>Employee Registration</h2>
+    {% csrf_token %}
+
+    <label>Name:</label>
+    <input type="text" name="Name" maxlength="50" required>
+
+    <label>Age:</label>
+    <input type="number" name="Age" required>
+
+    <label>Email:</label>
+    <input type="email" name="Email" required>
+
+    <label>Department:</label>
+    <input type="text" name="Department" maxlength="40" required>
+
+    <label>Salary:</label>
+    <input type="number" name="Salary" required>
+
+    <!-- Button group wrapper -->
+    <div class="button-group">
+        <button type="submit" class="submit-btn">Submit</button>
+      <button type="button" class="back-btn" onclick="window.location.href='{% url 'index' %}'">Back</button>
+
+    </div>
+</form>
+
+
+{% endblock %}

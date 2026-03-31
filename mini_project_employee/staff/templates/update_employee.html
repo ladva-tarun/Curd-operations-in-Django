@@ -1,0 +1,32 @@
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}" />
+{% endblock css %}
+
+{% block content %}
+<form method="post" action="{% url 'update_employee' e.id %}">
+    <h2>Update Employee</h2>
+    {% csrf_token %}
+
+    <label>Name:</label>
+    <input type="text" name="Name" maxlength="50" value="{{ e.Name }}" required>
+
+    <label>Age:</label>
+    <input type="number" name="Age" value="{{ e.Age }}" required>
+
+    <label>Email:</label>
+    <input type="email" name="Email" value="{{ e.Email }}" required>
+
+    <label>Department:</label>
+    <input type="text" name="Department" maxlength="40" value="{{ e.Department }}" required>
+
+    <label>Salary:</label>
+    <input type="number" name="Salary" value="{{ e.Salary }}" required>
+
+    <div class="button-group">
+        <button type="submit" class="submit-btn">Update</button>
+        <button type="button" class="back-btn"
+            onclick="window.location.href='{% url 'index' %}'">Back</button>
+    </div>
+</form>
+{% endblock %}

@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}" />
+{% endblock css %}
+{% block title %}Home | Employee Management System{% endblock %}
+
+{% block content %}
+<!-- Professional Hero Section -->
+<section class="hero-section">
+    
+    <!-- Left Column: Text Content -->
+    <div class="hero-text">
+        <span class="badge">★ Smart Management</span>
+        <h1>
+            Streamline Your <span class="highlight">Employee Management</span>
+        </h1>
+        <p>
+            Modernize your organization's employee record system. 
+            Access, manage, and analyze data efficiently with security-first technology, all in one place.
+        </p>
+       
+    </div>
+
+    <!-- Right Column: Image -->
+    <div class="hero-image">
+        <img src="https://img.freepik.com/free-vector/human-resources-concept-with-searching_23-2148671607.jpg" 
+             alt="Employee Management">
+    </div>
+
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+    <h6 class="section-subtitle">Core Features</h6>
+    <h2 class="section-title">Designed for Professional Excellence</h2>
+    <div class="section-divider"></div>
+
+    <!-- Feature Cards -->
+    <div class="features-container">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h4>Instant Updates</h4>
+            <p>Any updates to employee data are immediately reflected across the system.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h4>Military-Grade Security</h4>
+            <p>Employee data is encrypted and fully protected at all times.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h4>Advanced Analytics</h4>
+            <p>Visualize employee data in charts and tables for better decision-making.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
